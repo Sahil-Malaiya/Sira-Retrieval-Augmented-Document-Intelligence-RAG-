@@ -3,7 +3,7 @@ Overview
 
 SIRA is a Retrieval-Augmented Generation (RAG) based application that allows users to upload PDF documents and ask questions from them. The system processes documents, converts them into vector embeddings, and retrieves relevant context to generate accurate answers.
 
-The goal of this project is to simulate a real-world intelligent  document assistant using modern AI and backend technologies.
+The goal of this project is to simulate a real-world intelligent document assistant using modern AI and backend technologies.
 
 Key Features
 Upload and process PDF documents
